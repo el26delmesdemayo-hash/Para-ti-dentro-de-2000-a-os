@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Con mucho amor para ti 💗</title>
+
+
+<style>
+
+ /* 🔥 AQUÍ va TODO el CSS */
+
+    #fotosSorpresa img {
+      opacity: 0;
+      transform: translateY(30px) scale(0.9);
+      transition: all 0.8s ease;
+      width: 220px;
+      margin: 10px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    .mostrarFoto {
+      opacity: 1 !important;
+      transform: translateY(0) scale(1) !important;
+    }
+
+
+
+
+
+
+#cortina {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999;
+  display: flex;
+}
+
+.lado {
+  width: 50%;
+  height: 100%;
+  background: #ff4d6d; /* color romántico */
+  transition: transform 1.5s ease;
+}
+
+.izquierdo {
+  transform: translateX(0);
+}
+
+.derecho {
+  transform: translateX(0);
+}
+
+/* Animación */
+.abrir .izquierdo {
+  transform: translateX(-100%);
+}
+
+.abrir .derecho {
+  transform: translateX(100%);
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to top, #ff9a9e, #fad0c4);
+  text-align: center;
+  overflow-x: hidden;
+}
+
+h1 {
+  margin-top: 50px;
+  color: white;
+  font-size: 40px;
+}
+
+.mensaje {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  border-radius: 20px;
+  max-width: 600px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+img {
+  width: 220px;
+  border-radius: 15px;
+  margin: 10px;
+  transition: transform 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* Botón */
+button {
+  padding: 15px 25px;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #e63950;
+}
+
+/* Corazones */
+.corazon {
+  position: fixed;
+  bottom: 0;
+  font-size: 20px;
+  animation: subir 5s linear infinite;
+}
+
+@keyframes subir {
+  0% {transform: translateY(0); opacity: 1;}
+  100% {transform: translateY(-800px); opacity: 0;}
+}
+
+    /* AQUÍ va todo tu CSS */
+    #fotosSorpresa img {
+      width: 200px;
+      margin: 10px;
+      border-radius: 15px;
+
+
+      #fotosSorpresa {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 1s ease;
+}
+
+#fotosSorpresa.mostrar {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+    /* TODO tu CSS va aquí */
+
+    #fotosSorpresa img {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 2s ease;
+    }
+
+    .mostrarFoto {
+      opacity: 1 !important;
+      transform: translateY(0) !important;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+  <div id="cortina">
+  <div class="lado izquierdo"></div>
+  <div class="lado derecho"></div>
+</div>
+
+<h1>Para tí 💗</h1>
+
+<div class="mensaje">
+  <p>
+    Un pequeño regalo para la niña mas hermosa de mi vida 😊
+  </p>
+  <p>
+    Hice esto solo para recordarte lo importante que eres para mí 💕
+  </p>
+</div>
+
+<!-- Galería -->
+<div>
+  <img src="foto1.jpg" >
+  <img src="foto2.jpg">
+  <img src="foto3.jpg">
+  
+</div>
+
+<!-- Botón sorpresa -->
+<button onclick="mostrarMensaje()">Haz clic aquí 💌</button>
+
+<div id="sorpresa" style="display:none;" class="mensaje">
+  <p>
+   jaivelys, mi cielo bello, en este gran dia quiero desearte lo mejor para ti
+    has sido una gran chica, hermosa, inteligente, cariñosa, una chica con caracter
+     en todo este tiempo eh visto lo buena que eres, y lo especial que eres para mí
+     quiero decirte lo mucho que estoy agradecido que hayas llegado a mi vida
+     me has hecho cambiar muchas cosas para bien, me has dado felicidad
+     me das muchos animos, me haces sentir cosas que jamas pensé sentir.
+     
+     Aqui te quiero mostrar un pequeño pero hecho con mucho cariño regalito 💗
+  </p>
+
+  <div id="fotosSorpresa">
+  <img src="foto4.jpg">
+  <img src="foto5.jpg">
+  <img src="foto6.jpg">
+  <img src="foto7.jpg">
+  <img src="foto8.jpg">
+  <img src="foto9.jpg">
+  <img src="foto10.jpg">
+  <img src="foto11.jpg">
+  <img src="foto12.jpg">
+  <img src="foto13.jpg">
+  <img src="foto14.jpg">
+  <img src="foto15.jpg">
+  <img src="foto16.jpg">
+  <img src="foto17.jpg">
+  <img src="foto18.jpg">
+  <img src="foto19.jpg">
+  <img src="foto20.jpg">
+  <img src="foto21.jpg">
+  <img src="foto22.jpg">
+  <img src="foto23.jpg">
+  <img src="foto24.jpg">
+  <img src="foto25.jpg">
+  <img src="foto26.jpg">
+  <img src="foto27.jpg">
+  <img src="foto28.jpg">
+  <img src="foto29.jpg">
+  <img src="foto30.jpg">
+
+    <p>
+   Aqui pongo algunas fotitos de nuestros momentos, jugando, hablando y pasandola juntitos 💗
+
+
+
+  
+   <p>
+
+
+
+   </p>
+  ha sido increible el pasar tiempo contigo, no sabes lo feliz que me haces, lo contento que estoy
+   cuando juego contigo, contigo el tiempo pasa volando, se siente de maravilla, gracias por estar
+   conmigo siempre, aun a pesar de mis errores y defectos, 💗Te amo muchisimo mi niña 💗
+  </p>
+
+  <p>
+
+    Te deseo un gran feliz cumpleaños mi jaive 💗☺️
+
+  
+  </p>
+  
+
+</div>
+
+</div>
+
+<!-- Música -->
+<audio id="musica" loop>
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function mostrarMensaje() {
+  let sorpresa = document.getElementById("sorpresa");
+  sorpresa.style.display = "block";
+
+  let fotos = document.querySelectorAll("#fotosSorpresa img");
+
+  fotos.forEach((foto, index) => {
+    setTimeout(() => {
+      foto.classList.add("mostrarFoto");
+    }, index * 1000); // 800ms entre cada foto
+  });
+
+  let audio = document.getElementById("musica");
+  audio.play();
+}
+
+// corazones flotando
+setInterval(() => {
+  let corazon = document.createElement("div");
+  corazon.classList.add("corazon");
+  corazon.innerHTML = "❤️";
+  corazon.style.left = Math.random() * 100 + "vw";
+  corazon.style.fontSize = (Math.random() * 20 + 10) + "px";
+
+  document.body.appendChild(corazon);
+
+  setTimeout(() => {
+    corazon.remove();
+  }, 5000);
+}, 300);
+</script>
+<script>
+window.onload = function() {
+  setTimeout(() => {
+    document.getElementById("cortina").classList.add("abrir");
+  }, 500);
+
+  setTimeout(() => {
+  document.getElementById("cortina").style.display = "none";
+}, 2000);
+
+}
+</script>
+
+
+<script>
+function mostrarMensaje() {
+  let sorpresa = document.getElementById("sorpresa");
+  sorpresa.style.display = "block";
+
+  let fotos = document.querySelectorAll("#fotosSorpresa img");
+
+  fotos.forEach((foto, index) => {
+    setTimeout(() => {
+      foto.classList.add("mostrarFoto");
+    }, index * 900);
+  });
+
+  let audio = document.getElementById("musica");
+  audio.play();
+}
+</script>
+
+
+
+
+
+
+
+</body>
+</html>
